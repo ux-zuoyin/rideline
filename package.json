@@ -1,0 +1,22 @@
+{
+  "name": "rideline",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1 -d dist",
+    "test": "node src/test.mjs",
+    "offline": "npm run build && node src/offline.mjs RIDELINE.html"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow": "^6.0.2",
+    "@fontsource/barlow-condensed": "^6.0.2",
+    "@mapbox/vector-tile": "^3.0.0",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "lucide": "^1.97.0",
+    "mp4-muxer": "5.2.2",
+    "pbf": "^5.2.1"
+  },
+  "private": true
+}

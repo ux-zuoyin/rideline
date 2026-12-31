@@ -1,0 +1,23 @@
+# Generated output and developer settings
+/node_modules/
+/dist/
+/RIDELINE*.html
+.openai/
+.DS_Store
+.env*
+*.log
+*.pem
+*.key
+
+# Private activities, archives and exports
+/private/
+/imports/
+/exports/
+*.[Ff][Ii][Tt]
+*.[Gg][Pp][Xx]
+*.[Tt][Cc][Xx]
+*.[Cc][Ss][Vv]
+*.[Zz][Ii][Pp]
+*.[Gg][Zz]
+*.[Mm][Pp]4
+*.[Mm][Oo][Vv]
