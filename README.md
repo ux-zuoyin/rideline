@@ -2,7 +2,7 @@
 
 把一年的骑行记录叠在一张地图上。拖入带 GPS 的 FIT 文件或 ZIP，按骑行时间计算均速，查看途经的城市和国家，导出封面、竖屏短片和骑行明细。
 
-[下载最新版本](https://github.com/ux-zuoyin/rideline/releases/latest) · [本地开发](#本地开发) · [数据与隐私](#数据与隐私)
+**[在线使用 RIDELINE](https://ux-zuoyin.github.io/rideline/)** · [下载最新版本](https://github.com/ux-zuoyin/rideline/releases/latest) · [本地开发](#本地开发) · [数据与隐私](#数据与隐私)
 
 | 想做什么 | 选择哪个文件 | 使用方法 |
 | --- | --- | --- |
@@ -38,6 +38,10 @@ npm start
 - `src/yangtze.bin` 和 `src/rhine.bin` 包含区域底图。构建时会复制到 `dist/`。
 
 `npm test` 覆盖 FIT 校验、移动时间、ZIP 限制、千条骑行分组、跨国识别、封面与镜头底图完整性和加载失败重试。可用 `node src/test.mjs /path/to/rides.zip` 额外检查本机归档。建议把个人文件放在仓库外。
+
+## GitHub Pages 部署
+
+[在线版](https://ux-zuoyin.github.io/rideline/) 从 `gh-pages` 分支根目录发布。`main` 分支保存源码。更新线上版本时，先在 `main` 运行 `npm ci`、`npm test` 和 `npm run build`，再将 `dist/` 的构建产物同步到 `gh-pages` 根目录，保留 `.nojekyll`。推送 `gh-pages` 后，GitHub Pages 会发布新版本。
 
 ## 切换示例
 默认显示 130 条欧洲模拟骑行，按本地地理数据估算涉及 5 个国家、27 座城市。点击概览中的「欧洲五国 · 示例」切换到8 条沪苏示例。导入自己的 FIT 文件时，示例会自动退出。轨迹、时间、爬升和速度仅供演示，不能作为实际运动记录或导航依据。
